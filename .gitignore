@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Build artifacts
+build/
+*.spec
+
+# WorkBuddy project data
+.workbuddy/
+
+# dist: 只上传 exe(Git LFS), 排除其他文件(如图片)
+dist/*.png
+dist/*.jpg
+dist/*.jpeg
+dist/*.bmp
+dist/*.webp
+dist/*.gif
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
